@@ -194,6 +194,20 @@ defines a class. in java, we write :
 		}
 	}
 
+--
+
+##Data Class
+
+	data class User(id, name)
+
+Defines a data class. A data class automatically generates `getters/setters/toString/equals/hashCode` and a constructor with 0 parameters.
+
+You can construct a data class just like other classes, or you can construct in this way:
+
+	User(id=1, name='my-name')
+
+This kink of construction invokes 0-parameter constructor, and invoke setters with given values.
+
 >check [typeDef.lt](https://github.com/wkgcass/LessTyping/blob/master/src/test/resources/lang-demo/typeDef.lt) for more info
 
 --
