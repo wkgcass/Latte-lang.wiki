@@ -19,7 +19,7 @@
 在[这里](https://atom.io/packages/Atom-Latte-lang-Highlighting)有一个针对`Latte-lang`的语法高亮.  
 您可以直接在`atom`中搜索`Atom-Latte-lang-Highlighting`来完成安装, 也可以按照链接中的指示进行安装.
 
-![](http://latte.cassite.net/images/highlight.png)
+![](http://latte-lang.org/images/highlight.png)
 
 --
 
